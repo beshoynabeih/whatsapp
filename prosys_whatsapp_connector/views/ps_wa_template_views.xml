@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ps_wa_template_tree" model="ir.ui.view">
+        <field name="name">ps.wa.template.tree</field>
+        <field name="model">ps.wa.template</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="template_name"/>
+                <field name="lang_code"/>
+                <field name="category"/>
+                <field name="model_id"/>
+                <field name="account_id"/>
+                <field name="status" widget="badge"
+                       decoration-success="status == 'approved'"
+                       decoration-info="status == 'pending'"
+                       decoration-danger="status in ('rejected', 'disabled')"
+                       decoration-warning="status == 'paused'"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_template_form" model="ir.ui.view">
+        <field name="name">ps.wa.template.form</field>
+        <field name="model">ps.wa.template</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_submit" type="object" string="Submit for Approval" class="btn-primary"
+                            invisible="status not in ('draft', 'rejected')"/>
+                    <button name="action_sync_status" type="object" string="Refresh Status"
+                            invisible="status == 'draft'"/>
+                    <button name="action_reset_draft" type="object" string="Reset to Draft"
+                            invisible="status in ('draft', 'pending')"/>
+                    <button name="action_delete_remote" type="object" string="Delete at Provider"
+                            invisible="status == 'draft'"
+                            confirm="The template will be deleted at Meta / Taqnyat and archived here. Continue?"/>
+                    <field name="status" widget="statusbar" statusbar_visible="draft,pending,approved"/>
+                </header>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <field name="model" invisible="1"/>
+                    <div class="alert alert-danger" role="alert" invisible="not rejection_reason">
+                        <field name="rejection_reason"/>
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Invoice notification"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="account_id" readonly="status != 'draft'"/>
+                            <field name="template_name" readonly="status != 'draft'"/>
+                            <field name="lang_code" readonly="status != 'draft'"/>
+                            <field name="category" readonly="status != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="model_id" options="{'no_create': True}"/>
+                            <field name="phone_field"/>
+                            <field name="group_ids" widget="many2many_tags"/>
+                            <field name="provider_template_id"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Message" name="message">
+                            <div class="row">
+                                <div class="col-lg-7">
+                                    <group>
+                                        <field name="header_type" readonly="status != 'draft'"/>
+                                        <field name="header_text" invisible="header_type != 'text'"
+                                               readonly="status != 'draft'"/>
+                                        <field name="header_attachment_id"
+                                               invisible="header_type not in ('image', 'video', 'document') or report_id"/>
+                                        <field name="report_id" options="{'no_create': True}"
+                                               invisible="header_type != 'document'"/>
+                                        <field name="body" readonly="status != 'draft'"
+                                               placeholder="Hello {{1}}, your invoice {{2}} of {{3}} is ready."/>
+                                        <field name="footer_text" readonly="status != 'draft'"/>
+                                    </group>
+                                </div>
+                                <div class="col-lg-5">
+                                    <label for="preview" string="Preview" class="fw-bold"/>
+                                    <field name="preview" nolabel="1"/>
+                                </div>
+                            </div>
+                        </page>
+                        <page string="Variables" name="variables">
+                            <field name="variable_ids">
+                                <tree editable="bottom" create="false" delete="false">
+                                    <field name="name"/>
+                                    <field name="value_type"/>
+                                    <field name="field_name"
+                                           invisible="value_type != 'field'" required="value_type == 'field'"
+                                           placeholder="e.g. partner_id.name"/>
+                                    <field name="free_text" invisible="value_type != 'free_text'"/>
+                                    <field name="demo_value"/>
+                                </tree>
+                            </field>
+                            <div class="text-muted">
+                                Variables are created automatically from the {{1}}, {{2}}... placeholders.
+                                "Example" values are required by WhatsApp when submitting the template.
+                            </div>
+                        </page>
+                        <page string="Buttons" name="buttons">
+                            <field name="button_ids" readonly="status != 'draft'">
+                                <tree editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="button_type"/>
+                                    <field name="text"/>
+                                    <field name="url_type" invisible="button_type != 'url'"/>
+                                    <field name="url" invisible="button_type != 'url'"
+                                           required="button_type == 'url'"/>
+                                    <field name="phone_number" invisible="button_type != 'phone'"
+                                           required="button_type == 'phone'"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_template_search" model="ir.ui.view">
+        <field name="name">ps.wa.template.search</field>
+        <field name="model">ps.wa.template</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="template_name"/>
+                <field name="model_id"/>
+                <field name="account_id"/>
+                <filter name="approved" string="Approved" domain="[('status', '=', 'approved')]"/>
+                <filter name="pending" string="Pending" domain="[('status', '=', 'pending')]"/>
+                <filter name="draft" string="Draft" domain="[('status', '=', 'draft')]"/>
+                <separator/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_model" string="Applies To" context="{'group_by': 'model_id'}"/>
+                    <filter name="group_status" string="Status" context="{'group_by': 'status'}"/>
+                    <filter name="group_account" string="Account" context="{'group_by': 'account_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_ps_wa_templates" model="ir.actions.act_window">
+        <field name="name">WhatsApp Templates</field>
+        <field name="res_model">ps.wa.template</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_ps_wa_template_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first WhatsApp template</p>
+            <p>Templates are required to start a conversation. Create them here and submit them for
+               approval, or press "Sync Templates" on the WhatsApp account to import existing ones.</p>
+        </field>
+    </record>
+</odoo>

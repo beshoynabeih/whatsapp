@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ps_wa_channel_tree" model="ir.ui.view">
+        <field name="name">discuss.channel.ps_wa.tree</field>
+        <field name="model">discuss.channel</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <tree create="false" edit="false">
+                <field name="name"/>
+                <field name="ps_wa_partner_id"/>
+                <field name="ps_wa_number"/>
+                <field name="ps_wa_account_id"/>
+                <field name="ps_wa_last_inbound"/>
+                <field name="ps_wa_window_open" string="Can Reply"/>
+                <button name="action_ps_wa_open_discuss" type="object" string="Open" icon="fa-comments"/>
+                <button name="action_ps_wa_send_template" type="object" string="Send Template" icon="fa-paper-plane"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_channel_search" model="ir.ui.view">
+        <field name="name">discuss.channel.ps_wa.search</field>
+        <field name="model">discuss.channel</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="ps_wa_number"/>
+                <field name="ps_wa_partner_id"/>
+                <field name="ps_wa_account_id"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_account" string="Account" context="{'group_by': 'ps_wa_account_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_ps_wa_channels" model="ir.actions.act_window">
+        <field name="name">WhatsApp Conversations</field>
+        <field name="res_model">discuss.channel</field>
+        <field name="view_mode">tree</field>
+        <field name="view_id" ref="view_ps_wa_channel_tree"/>
+        <field name="search_view_id" ref="view_ps_wa_channel_search"/>
+        <field name="domain">[('ps_wa_account_id', '!=', False)]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No WhatsApp conversations yet</p>
+            <p>Conversations are created automatically when a customer sends a message to your WhatsApp number.</p>
+        </field>
+    </record>
+</odoo>

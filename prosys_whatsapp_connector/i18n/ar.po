@@ -1,0 +1,1654 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* prosys_whatsapp_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 21:00+0000\n"
+"PO-Revision-Date: 2026-12-01 21:00+0000\n"
+"Last-Translator: ProSys Technology\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid "\"%(path)s\" is not a valid field path on %(model)s."
+msgstr "\"%(path)s\" ليس مسار حقل صالحًا في %(model)s."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+#, python-format
+msgid "%(count)s of %(total)s documents have no valid WhatsApp number and will be skipped."
+msgstr "%(count)s من أصل %(total)s مستند بدون رقم واتساب صالح وسيتم تخطيها."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/discuss_channel.py:0
+#, python-format
+msgid "%(file)s is too large for WhatsApp (%(type)s files are limited to %(size)s MB)."
+msgstr "حجم %(file)s كبير جدًا لواتساب (الحد الأقصى لملفات %(type)s هو %(size)s ميجابايت)."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+#, python-format
+msgid "%s recipient(s) opted out of marketing messages and will be skipped."
+msgstr "%s مستلم ألغى الاشتراك في الرسائل التسويقية وسيتم تخطيه."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#, python-format
+msgid "%s template(s) synchronised."
+msgstr "تمت مزامنة %s قالب."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+#, python-format
+msgid "%s WhatsApp message(s) queued."
+msgstr "تمت جدولة %s رسالة واتساب للإرسال."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/taqnyat.py:0
+msgid "401 - Taqnyat rejected the Bearer token. Check that it is valid and enabled for WhatsApp."
+msgstr "401 - رفضت تقنيات رمز Bearer. تأكد أنه صحيح ومفعّل لخدمة واتساب."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#, python-format
+msgid "[%s received, download failed]"
+msgstr "[تم استلام %s، وفشل التنزيل]"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#, python-format
+msgid "[%s received]"
+msgstr "[تم استلام %s]"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__accepted
+msgid "Accepted by Provider"
+msgstr "قبلها المزود"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__meta_access_token
+msgid "Access Token"
+msgstr "رمز الوصول"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__account_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__account_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__account_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__account_id
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_channel_search
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Account"
+msgstr "الحساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_needaction
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__active
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: prosys_whatsapp_connector
+#: model:res.groups,name:prosys_whatsapp_connector.group_ps_wa_manager
+msgid "Administrator"
+msgstr "مدير"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__group_ids
+msgid "Allowed Groups"
+msgstr "المجموعات المسموحة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__allowed_template_ids
+msgid "Allowed Template"
+msgstr "القوالب المسموحة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__taqnyat_base_url
+msgid "API Base URL"
+msgstr "الرابط الأساسي للواجهة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__meta_app_id
+msgid "App ID"
+msgstr "معرف التطبيق (App ID)"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__meta_app_secret
+msgid "App Secret"
+msgstr "سر التطبيق (App Secret)"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__model_id
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Applies To"
+msgstr "ينطبق على"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__status__approved
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_attachment_count
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__category__authentication
+msgid "Authentication"
+msgstr "مصادقة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__taqnyat_token
+msgid "Bearer Token"
+msgstr "رمز Bearer"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__body
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__body
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__line_type__body
+msgid "Body"
+msgstr "النص"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__button_type
+msgid "Button Type"
+msgstr "نوع الزر"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__line_type__button
+msgid "Button URL"
+msgstr "رابط الزر"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__button_ids
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Buttons"
+msgstr "الأزرار"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_button__button_type__phone
+msgid "Call Number"
+msgstr "اتصال برقم"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__callback_secret
+msgid "Callback Secret"
+msgstr "سر رابط الاستدعاء"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__callback_url
+msgid "Callback Url"
+msgstr "رابط الاستدعاء"
+
+#. module: prosys_whatsapp_connector
+#: model:res.groups,comment:prosys_whatsapp_connector.group_ps_wa_user
+msgid "Can read and reply to WhatsApp conversations."
+msgstr "يمكنه قراءة محادثات واتساب والرد عليها."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_channel_tree
+msgid "Can Reply"
+msgstr "يمكن الرد"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_composer_form
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__cancel
+msgid "Cancelled"
+msgstr "ملغاة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__category
+msgid "Category"
+msgstr "الفئة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__channel_count
+msgid "Channel Count"
+msgstr "عدد المحادثات"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_server_action_form_ps_wa
+msgid "Choose an approved template..."
+msgstr "اختر قالبًا معتمدًا..."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.actions.act_window,help:prosys_whatsapp_connector.action_ps_wa_accounts
+msgid "Choose Taqnyat or the Meta WhatsApp Cloud API, enter the credentials and test the connection."
+msgstr "اختر تقنيات أو واجهة واتساب السحابية من Meta، وأدخل بيانات الربط ثم اختبر الاتصال."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ir_actions_server.py:0
+msgid "Choose the WhatsApp template to send."
+msgstr "اختر قالب واتساب المراد إرساله."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__opt_in_keywords
+msgid "Comma-separated. A customer sending one of these words receives marketing templates again."
+msgstr "مفصولة بفواصل. العميل الذي يرسل إحدى هذه الكلمات يستلم القوالب التسويقية مجددًا."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__opt_out_keywords
+msgid "Comma-separated. A customer sending one of these words stops receiving marketing templates."
+msgstr "مفصولة بفواصل. العميل الذي يرسل إحدى هذه الكلمات يتوقف عن استلام القوالب التسويقية."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__company_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__company_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: prosys_whatsapp_connector
+#: model:res.groups,comment:prosys_whatsapp_connector.group_ps_wa_manager
+msgid "Configures WhatsApp accounts and credentials."
+msgstr "يضبط حسابات واتساب وبيانات الربط."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.actions.act_window,help:prosys_whatsapp_connector.action_ps_wa_accounts
+msgid "Connect your first WhatsApp Business number"
+msgstr "اربط أول رقم واتساب للأعمال"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_account__connection_state__ok
+msgid "Connected"
+msgstr "متصل"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#, python-format
+msgid "Connected to %(name)s (quality: %(quality)s)."
+msgstr "تم الاتصال بـ %(name)s (الجودة: %(quality)s)."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#, python-format
+msgid "Connection failed: %s"
+msgstr "فشل الاتصال: %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__connection_message
+msgid "Connection Message"
+msgstr "رسالة الاتصال"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__connection_state
+msgid "Connection State"
+msgstr "حالة الاتصال"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+msgid "Connection successful."
+msgstr "تم الاتصال بنجاح."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__partner_id
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid ""
+"Contacts who opt out no longer receive Marketing templates;\n"
+"                                Utility and Authentication templates are still sent."
+msgstr "جهات الاتصال التي تلغي الاشتراك لا تستلم القوالب التسويقية؛ وتستمر القوالب الخدمية وقوالب المصادقة في الإرسال."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__channel_id
+msgid "Conversation"
+msgstr "المحادثة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__channel_ids
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_channels
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Conversations"
+msgstr "المحادثات"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.actions.act_window,help:prosys_whatsapp_connector.action_ps_wa_channels
+msgid "Conversations are created automatically when a customer sends a message to your WhatsApp number."
+msgstr "تُنشأ المحادثات تلقائيًا عندما يرسل العميل رسالة إلى رقم واتساب الخاص بك."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid ""
+"Could not delete the template:\n"
+"%s"
+msgstr ""
+"تعذر حذف القالب:\n"
+"%s"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/base.py:0
+#, python-format
+msgid "Could not download the media: %s"
+msgstr "تعذر تنزيل الملف: %s"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/base.py:0
+#, python-format
+msgid "Could not reach %(provider)s: %(error)s"
+msgstr "تعذر الوصول إلى %(provider)s: %(error)s"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.actions.act_window,help:prosys_whatsapp_connector.action_ps_wa_templates
+msgid "Create your first WhatsApp template"
+msgstr "أنشئ أول قالب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__create_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__create_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__create_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__create_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__create_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__create_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__create_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__create_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__create_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__create_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__create_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__create_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Credentials"
+msgstr "بيانات الربط"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_form
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_tree
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__default_country_id
+msgid "Default Country"
+msgstr "الدولة الافتراضية"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Delete at Provider"
+msgstr "حذف لدى المزود"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__delivered
+msgid "Delivered"
+msgstr "تم التسليم"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__direction
+msgid "Direction"
+msgstr "الاتجاه"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__status__disabled
+msgid "Disabled"
+msgstr "معطّل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__display_name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__display_name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__display_name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__display_name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__display_name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__display_name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__header_type__document
+msgid "Document"
+msgstr "مستند"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__value_type__field
+msgid "Document Field"
+msgstr "حقل من المستند"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__res_id
+msgid "Document ID"
+msgstr "معرف المستند"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__res_model
+msgid "Document Model"
+msgstr "نموذج المستند"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__model_id
+msgid "Documents this template can be sent from (adds a WhatsApp action on them)."
+msgstr "المستندات التي يمكن إرسال هذا القالب منها (يضيف إجراء واتساب عليها)."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__status__draft
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_button__url_type__dynamic
+msgid "Dynamic"
+msgstr "ديناميكي"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "e.g. Invoice notification"
+msgstr "مثال: إشعار الفاتورة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "e.g. partner_id.name"
+msgstr "مثال: partner_id.name"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template_variable__field_name
+msgid "e.g. partner_id.name, amount_total, name"
+msgstr "مثل partner_id.name أو amount_total أو name"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "e.g. Sales WhatsApp"
+msgstr "مثال: واتساب المبيعات"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__error
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_account__connection_state__error
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_webhook_event__state__error
+msgid "Error"
+msgstr "خطأ"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_webhook_event_search
+msgid "Errors"
+msgstr "الأخطاء"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_webhook_event.py:0
+#, python-format
+msgid "Event #%s"
+msgstr "حدث رقم %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__demo_value
+msgid "Example"
+msgstr "مثال"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template_variable__demo_value
+msgid "Example value sent to Meta for approval and used in the preview."
+msgstr "قيمة مثال تُرسل إلى Meta للاعتماد وتُستخدم في المعاينة."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__failed
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+msgid "Failed"
+msgstr "فشلت"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__failure_reason
+msgid "Failure Reason"
+msgstr "سبب الفشل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__field_name
+msgid "Field Path"
+msgstr "مسار الحقل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__header_attachment_id
+msgid "Fixed image / video / document sent with every message."
+msgstr "صورة / فيديو / مستند ثابت يُرسل مع كل رسالة."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__value_type__free_text
+msgid "Fixed Text"
+msgstr "نص ثابت"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_follower_ids
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_partner_ids
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (جهات الاتصال)"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__footer_text
+msgid "Footer"
+msgstr "التذييل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__report_id
+msgid "For document headers: attach this PDF report of the document (e.g. the invoice)."
+msgstr "لترويسة المستند: يُرفق تقرير PDF هذا الخاص بالمستند (مثل الفاتورة)."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template_button__url
+msgid "For dynamic URLs end the address with {{1}}."
+msgstr "للروابط الديناميكية أنهِ العنوان بـ {{1}}."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__meta_api_version
+msgid "Graph API Version"
+msgstr "إصدار Graph API"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_channel_search
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__has_message
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__line_type__header
+msgid "Header"
+msgstr "الترويسة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__attachment_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__header_attachment_id
+msgid "Header File"
+msgstr "ملف الترويسة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__report_id
+msgid "Header Report"
+msgstr "تقرير الترويسة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__header_text
+msgid "Header Text"
+msgstr "نص الترويسة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__header_type
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__header_type
+msgid "Header Type"
+msgstr "نوع الترويسة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Hello {{1}}, your invoice {{2}} of {{3}} is ready."
+msgstr "مرحبًا {{1}}، فاتورتك {{2}} بقيمة {{3}} جاهزة."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__message_needaction
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة تحتاج إلى اهتمامك."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__message_has_error
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محددًا، فهناك رسائل بها خطأ في التسليم."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__header_type__image
+msgid "Image"
+msgstr "صورة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid ""
+"In Meta: WhatsApp &gt; Configuration &gt; Webhook, paste the Callback URL and the\n"
+"                                Verify Token, then subscribe to the <b>messages</b> field."
+msgstr "في Meta: WhatsApp &gt; Configuration &gt; Webhook، الصق رابط الاستدعاء ورمز التحقق، ثم اشترك في الحقل <b>messages</b>."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__outgoing
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+msgid "In Queue"
+msgstr "في قائمة الانتظار"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid ""
+"In your Taqnyat account open Developer &gt; Application, create an\n"
+"                                    application with only the WhatsApp service enabled and copy its Bearer token."
+msgstr "في حسابك على تقنيات افتح المطور &gt; التطبيقات، وأنشئ تطبيقًا مفعّلًا فيه خدمة واتساب فقط، ثم انسخ رمز Bearer الخاص به."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__direction__in
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+msgid "Incoming"
+msgstr "واردة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_is_follower
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__key
+msgid "Key"
+msgstr "المفتاح"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__lang_code
+msgid "Language Code"
+msgstr "رمز اللغة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_discuss_channel__ps_wa_last_inbound
+msgid "Last Customer Message"
+msgstr "آخر رسالة من العميل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__write_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__write_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__write_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__write_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__write_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__write_uid
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__write_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__write_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__write_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__write_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__write_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__write_date
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__line_type
+msgid "Line Type"
+msgstr "الموضع في الرسالة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__mail_message_id
+msgid "Mail Message"
+msgstr "رسالة البريد"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__category__marketing
+msgid "Marketing"
+msgstr "تسويقي"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_count
+msgid "Message Count"
+msgstr "عدد الرسائل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_has_error
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسائل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__message_type
+msgid "Message Type"
+msgstr "نوع الرسالة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_ids
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_ids
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_messages
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#, python-format
+msgid "Meta did not return a download URL for media %s."
+msgstr "لم تُرجع Meta رابط تنزيل للملف %s."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#, python-format
+msgid "Meta did not return a media id: %s"
+msgstr "لم تُرجع Meta معرف الملف: %s"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#, python-format
+msgid "Meta did not return a message id: %s"
+msgstr "لم تُرجع Meta معرف الرسالة: %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_account__provider__meta
+msgid "Meta WhatsApp Cloud API"
+msgstr "واجهة واتساب السحابية من Meta"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#, python-format
+msgid "Missing Meta settings: %s"
+msgstr "إعدادات Meta ناقصة: %s"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/taqnyat.py:0
+msgid "Missing Taqnyat Bearer token."
+msgstr "رمز Bearer الخاص بتقنيات غير موجود."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__model
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__model
+msgid "Model Name"
+msgstr "اسم النموذج"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__name
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__template_name
+msgid "Name of the template at Meta / Taqnyat: lowercase letters, digits and underscores."
+msgstr "اسم القالب لدى Meta / تقنيات: أحرف إنجليزية صغيرة وأرقام وشرطة سفلية فقط."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_webhook_event__state__new
+msgid "New"
+msgstr "جديد"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_composer_form
+msgid "No approved WhatsApp template applies to this document type yet."
+msgstr "لا يوجد حتى الآن قالب واتساب معتمد لهذا النوع من المستندات."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+#, python-format
+msgid ""
+"No message was sent:\n"
+"%s"
+msgstr ""
+"لم يتم إرسال أي رسالة:\n"
+"%s"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.actions.act_window,help:prosys_whatsapp_connector.action_ps_wa_channels
+msgid "No WhatsApp conversations yet"
+msgstr "لا توجد محادثات واتساب بعد"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+msgid "no WhatsApp number"
+msgstr "لا يوجد رقم واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__header_type__none
+msgid "None"
+msgstr "بدون"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_account__connection_state__draft
+msgid "Not Tested"
+msgstr "لم يُختبر"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_needaction_counter
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__message_has_error_counter
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__message_needaction_counter
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراء"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__message_has_error_counter
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__display_phone_number
+msgid "Number shown to customers (filled by Test Connection for Meta)."
+msgstr "الرقم الذي يظهر للعملاء (يُملأ تلقائيًا عند اختبار الاتصال مع Meta)."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_message.py:0
+msgid "Only failed or cancelled outgoing messages can be retried."
+msgstr "يمكن إعادة إرسال الرسائل الصادرة الفاشلة أو الملغاة فقط."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__group_ids
+msgid "Only these groups can send this template. Empty = every WhatsApp user."
+msgstr "هذه المجموعات فقط يمكنها إرسال القالب. فارغ = جميع مستخدمي واتساب."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_composer__phone
+msgid "Only used when sending to a single document."
+msgstr "يُستخدم فقط عند الإرسال لمستند واحد."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_channel_tree
+msgid "Open"
+msgstr "فتح"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_form
+msgid "Open Conversation"
+msgstr "فتح المحادثة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_form
+msgid "Open Document"
+msgstr "فتح المستند"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__opt_in_keywords
+msgid "Opt-in Keywords"
+msgstr "كلمات الاشتراك"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Opt-out"
+msgstr "إلغاء الاشتراك"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__opt_out_keywords
+msgid "Opt-out Keywords"
+msgstr "كلمات إلغاء الاشتراك"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+msgid "opted out of marketing messages"
+msgstr "ألغى الاشتراك في الرسائل التسويقية"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__direction__out
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+msgid "Outgoing"
+msgstr "صادرة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__phone_field
+msgid "Path of the phone field on the document, e.g. partner_id.mobile on a sales order."
+msgstr "مسار حقل الهاتف في المستند، مثل partner_id.mobile في أمر البيع."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__status__paused
+msgid "Paused"
+msgstr "موقوف مؤقتًا"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__payload
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__payload
+msgid "Payload"
+msgstr "محتوى الطلب"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_webhook_event_search
+msgid "Pending"
+msgstr "بانتظار الاعتماد"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__status__pending
+msgid "Pending Approval"
+msgstr "بانتظار الاعتماد"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__phone_field
+msgid "Phone Field"
+msgstr "حقل الهاتف"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__phone_number
+msgid "Phone Number"
+msgstr "رقم الهاتف"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__meta_phone_number_id
+msgid "Phone Number ID"
+msgstr "معرف رقم الهاتف"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__value_type__portal_url
+msgid "Portal Link"
+msgstr "رابط البوابة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__position
+msgid "Position"
+msgstr "الترتيب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template_button__sequence_index
+msgid "Position used by WhatsApp (0-based)."
+msgstr "الموضع المستخدم لدى واتساب (يبدأ من 0)."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__preview
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__preview
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Preview"
+msgstr "معاينة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_webhook_event_form
+msgid "Process Again"
+msgstr "إعادة المعالجة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_webhook_event__state__done
+msgid "Processed"
+msgstr "تمت المعالجة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__processed_date
+msgid "Processed Date"
+msgstr "تاريخ المعالجة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__provider
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__provider
+msgid "Provider"
+msgstr "المزود"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__provider_message_id
+msgid "Provider Message ID"
+msgstr "معرف الرسالة لدى المزود"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__provider_state
+msgid "Provider State"
+msgstr "الحالة لدى المزود"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__provider_template_id
+msgid "Provider Template ID"
+msgstr "معرف القالب لدى المزود"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_button__button_type__quick_reply
+msgid "Quick Reply"
+msgstr "رد سريع"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__read
+msgid "Read"
+msgstr "مقروءة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__received
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_webhook_event_form
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_webhook_event_tree
+msgid "Received"
+msgstr "مستلمة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_composer_form
+msgid "Recipients"
+msgstr "المستلمون"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__record_count
+msgid "Record Count"
+msgstr "عدد السجلات"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Refresh Status"
+msgstr "تحديث الحالة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Regenerate Secrets"
+msgstr "إعادة توليد الرموز السرية"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__status__rejected
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_message.py:0
+msgid "Rejected by WhatsApp."
+msgstr "رفضها واتساب."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__rejection_reason
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_discuss_channel__ps_wa_window_end
+msgid "Reply Window Ends"
+msgstr "نهاية نافذة الرد"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_discuss_channel__ps_wa_window_open
+msgid "Reply Window Open"
+msgstr "نافذة الرد مفتوحة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__res_ids
+msgid "Res"
+msgstr "المستندات"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__res_model
+msgid "Res Model"
+msgstr "نموذج المستند"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__notify_user_ids
+msgid "Responsible Users"
+msgstr "المستخدمون المسؤولون"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_form
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__retry_count
+msgid "Retry Count"
+msgstr "عدد المحاولات"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+msgid "Save the account to get the callback URL."
+msgstr "احفظ الحساب للحصول على رابط الاستدعاء."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_composer_form
+msgid "Send"
+msgstr "إرسال"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_channel_tree
+msgid "Send Template"
+msgstr "إرسال قالب"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid ""
+"Send this Callback URL to Taqnyat (or set it in your Taqnyat account) so customer\n"
+"                                messages and delivery reports reach Odoo. It contains a secret: do not share it."
+msgstr "أرسل رابط الاستدعاء هذا إلى تقنيات (أو أدخله في حسابك لديهم) لتصل رسائل العملاء وتقارير التسليم إلى أودو. يحتوي الرابط على رمز سري: لا تشاركه."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ir_actions_server__state__ps_whatsapp
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ir_cron__state__ps_whatsapp
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_composer_form
+msgid "Send WhatsApp"
+msgstr "إرسال واتساب"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/discuss_channel.py:0
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_composer
+msgid "Send WhatsApp Template"
+msgstr "إرسال قالب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_variable__value_type__user_name
+msgid "Sender Name"
+msgstr "اسم المرسل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_message__state__sent
+msgid "Sent"
+msgstr "مرسلة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__sequence
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__sequence
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__sequence_index
+msgid "Sequence Index"
+msgstr "ترتيب الزر"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid "Set the field path of variable %s."
+msgstr "أدخل مسار الحقل للمتغير %s."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+msgid "Set the WhatsApp Business Account ID to manage templates."
+msgstr "أدخل معرف حساب واتساب للأعمال لإدارة القوالب."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+#, python-format
+msgid "Skipped: %s"
+msgstr "تم تخطي: %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__state
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_webhook_event__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_button__url_type__static
+msgid "Static"
+msgstr "ثابت"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__status
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_message_search
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Submit for Approval"
+msgstr "إرسال للاعتماد"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Sync Templates"
+msgstr "مزامنة القوالب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_account__provider__taqnyat
+msgid "Taqnyat"
+msgstr "تقنيات"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/taqnyat.py:0
+#, python-format
+msgid "Taqnyat accepted the token (%s templates found)."
+msgstr "قبلت تقنيات الرمز (تم العثور على %s قالب)."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/taqnyat.py:0
+#, python-format
+msgid "Taqnyat did not return a message id: %s"
+msgstr "لم تُرجع تقنيات معرف الرسالة: %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__template_name
+msgid "Technical Name"
+msgstr "الاسم التقني"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__template_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__template_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__template_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__template_id
+msgid "Template"
+msgstr "القالب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__template_count
+msgid "Template Count"
+msgstr "عدد القوالب"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#, python-format
+msgid ""
+"Template synchronisation failed for %(account)s:\n"
+"%(error)s"
+msgstr ""
+"فشلت مزامنة القوالب للحساب %(account)s:\n"
+"%(error)s"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid "Template: %s"
+msgstr "القالب: %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__template_ids
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_templates
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Templates"
+msgstr "القوالب"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.actions.act_window,help:prosys_whatsapp_connector.action_ps_wa_templates
+msgid ""
+"Templates are required to start a conversation. Create them here and submit them for\n"
+"               approval, or press \"Sync Templates\" on the WhatsApp account to import existing ones."
+msgstr "القوالب مطلوبة لبدء المحادثة. أنشئها هنا وأرسلها للاعتماد، أو اضغط \"مزامنة القوالب\" في حساب واتساب لاستيراد القوالب الموجودة."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+msgid "Templates with an image, video or document header must be created in the Meta / Taqnyat portal (the example file is uploaded there), then synchronised here."
+msgstr "القوالب ذات ترويسة صورة أو فيديو أو مستند يجب إنشاؤها في بوابة Meta / تقنيات (حيث يُرفع ملف المثال) ثم مزامنتها هنا."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Test Connection"
+msgstr "اختبار الاتصال"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__text
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__free_text
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__header_type__text
+msgid "Text"
+msgstr "نص"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/discuss_channel.py:0
+msgid "The 24-hour WhatsApp reply window for this conversation is closed. WhatsApp only allows free messages within 24 hours of the customer's last message; outside it, send an approved template (WhatsApp > Conversations > Send Template)."
+msgstr "انتهت نافذة الرد (24 ساعة) لهذه المحادثة. يسمح واتساب بالرسائل الحرة خلال 24 ساعة فقط من آخر رسالة للعميل؛ بعدها أرسل قالبًا معتمدًا (واتساب > المحادثات > إرسال قالب)."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_res_partner__ps_wa_opt_out
+msgid "The contact does not want WhatsApp marketing messages. Utility and authentication templates are still sent."
+msgstr "لا ترغب جهة الاتصال في رسائل واتساب التسويقية. تستمر القوالب الخدمية وقوالب المصادقة في الإرسال."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+msgid "The contact opted in again to WhatsApp marketing messages."
+msgstr "اشتركت جهة الاتصال مجددًا في رسائل واتساب التسويقية."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+msgid "The contact opted out of WhatsApp marketing messages."
+msgstr "ألغت جهة الاتصال اشتراكها في رسائل واتساب التسويقية."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "The current callback URL / verify token will stop working. Continue?"
+msgstr "سيتوقف رابط الاستدعاء / رمز التحقق الحالي عن العمل. هل تريد المتابعة؟"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+msgid "The technical name may only contain lowercase letters, digits and underscores."
+msgstr "الاسم التقني يجب أن يحتوي فقط على أحرف إنجليزية صغيرة وأرقام وشرطة سفلية."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid ""
+"The template was not accepted:\n"
+"%s"
+msgstr ""
+"لم يتم قبول القالب:\n"
+"%s"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "The template will be deleted at Meta / Taqnyat and archived here. Continue?"
+msgstr "سيتم حذف القالب لدى Meta / تقنيات وأرشفته هنا. هل تريد المتابعة؟"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid "The WhatsApp account %s is archived."
+msgstr "حساب واتساب %s مؤرشف."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/discuss_channel.py:0
+msgid "The WhatsApp message is empty."
+msgstr "رسالة واتساب فارغة."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ir_actions_server.py:0
+#, python-format
+msgid "The WhatsApp template %s is not approved."
+msgstr "قالب واتساب %s غير معتمد."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ir_actions_server.py:0
+#, python-format
+msgid "The WhatsApp template must apply to %s."
+msgstr "يجب أن ينطبق قالب واتساب على %s."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/discuss_channel.py:0
+msgid "This conversation has no contact."
+msgstr "هذه المحادثة بدون جهة اتصال."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_message.py:0
+msgid "This message has no conversation."
+msgstr "هذه الرسالة بدون محادثة."
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_message.py:0
+msgid "This message is not linked to a document."
+msgstr "هذه الرسالة غير مرتبطة بمستند."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ir_actions_server__state
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ir_cron__state
+msgid "Type"
+msgstr "النوع"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__url
+msgid "Url"
+msgstr "الرابط"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_button__url_type
+msgid "Url Type"
+msgstr "نوع الرابط"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__body
+msgid "Use {{1}}, {{2}}... for variables."
+msgstr "استخدم {{1}} و {{2}}... للمتغيرات."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__default_country_id
+msgid "Used to complete local phone numbers (e.g. 05xxxxxxxx) with the country code."
+msgstr "تُستخدم لإكمال أرقام الجوال المحلية (مثل 05xxxxxxxx) برمز الدولة."
+
+#. module: prosys_whatsapp_connector
+#: model:res.groups,name:prosys_whatsapp_connector.group_ps_wa_user
+msgid "User"
+msgstr "مستخدم"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_account__notify_user_ids
+msgid "Users added to every WhatsApp conversation of this account."
+msgstr "مستخدمون يُضافون إلى كل محادثة واتساب في هذا الحساب."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__category__utility
+msgid "Utility"
+msgstr "خدمي"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__value_type
+msgid "Value"
+msgstr "القيمة"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid ""
+"Values from your Meta developer app (WhatsApp &gt; API Setup).\n"
+"                                    Use a permanent System User token."
+msgstr "القيم من تطبيق المطور في Meta (WhatsApp &gt; API Setup). استخدم رمز وصول دائم لمستخدم النظام."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template_variable__name
+msgid "Variable"
+msgstr "المتغير"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_template__variable_ids
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid "Variables"
+msgstr "المتغيرات"
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_template_form
+msgid ""
+"Variables are created automatically from the {{1}}, {{2}}... placeholders.\n"
+"                                \"Example\" values are required by WhatsApp when submitting the template."
+msgstr "تُنشأ المتغيرات تلقائيًا من العناصر {{1}} و {{2}}... ويطلب واتساب قيم \"المثال\" عند إرسال القالب للاعتماد."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template__header_type__video
+msgid "Video"
+msgstr "فيديو"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields.selection,name:prosys_whatsapp_connector.selection__ps_wa_template_button__button_type__url
+msgid "Visit Website"
+msgstr "زيارة الموقع"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__warning
+msgid "Warning"
+msgstr "تحذير"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/providers/meta.py:0
+msgid "Warning: set the App Secret, otherwise incoming webhooks are rejected."
+msgstr "تنبيه: أدخل سر التطبيق، وإلا سيتم رفض رسائل Webhook الواردة."
+
+#. module: prosys_whatsapp_connector
+#: model_terms:ir.ui.view,arch_db:prosys_whatsapp_connector.view_ps_wa_account_form
+msgid "Webhook"
+msgstr "Webhook"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.act_window,name:prosys_whatsapp_connector.action_ps_wa_webhook_events
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_webhook_events
+msgid "Webhook Events"
+msgstr "أحداث Webhook"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__webhook_verify_token
+msgid "Webhook Verify Token"
+msgstr "رمز التحقق من Webhook"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+#: model:ir.module.category,name:prosys_whatsapp_connector.module_category_ps_wa
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_root
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_discuss_channel__ps_wa_account_id
+msgid "WhatsApp Account"
+msgstr "حساب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.act_window,name:prosys_whatsapp_connector.action_ps_wa_accounts
+#: model:ir.ui.menu,name:prosys_whatsapp_connector.menu_ps_wa_accounts
+msgid "WhatsApp Accounts"
+msgstr "حسابات واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_account
+msgid "WhatsApp Business Account"
+msgstr "حساب واتساب للأعمال"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__meta_waba_id
+msgid "WhatsApp Business Account ID"
+msgstr "معرف حساب واتساب للأعمال"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_discuss_channel__ps_wa_partner_id
+msgid "WhatsApp Contact"
+msgstr "جهة اتصال واتساب"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_account.py:0
+#, python-format
+msgid "WhatsApp conversation via %s"
+msgstr "محادثة واتساب عبر %s"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.act_window,name:prosys_whatsapp_connector.action_ps_wa_channels
+msgid "WhatsApp Conversations"
+msgstr "محادثات واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_template__lang_code
+msgid "WhatsApp language code, e.g. ar, en, en_US."
+msgstr "رمز لغة واتساب، مثل ar أو en أو en_US."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_message
+msgid "WhatsApp Message"
+msgstr "رسالة واتساب"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_message.py:0
+msgid "WhatsApp message not delivered:"
+msgstr "لم يتم تسليم رسالة واتساب:"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,help:prosys_whatsapp_connector.field_ps_wa_message__payload
+msgid "WhatsApp message object sent to the provider (templates)."
+msgstr "كائن رسالة واتساب المرسل إلى المزود (للقوالب)."
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.act_window,name:prosys_whatsapp_connector.action_ps_wa_messages
+msgid "WhatsApp Messages"
+msgstr "رسائل واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_discuss_channel__ps_wa_number
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_account__display_phone_number
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_composer__phone
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ps_wa_message__phone
+msgid "WhatsApp Number"
+msgstr "رقم واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_res_partner__ps_wa_opt_out
+msgid "WhatsApp Opt-out"
+msgstr "إلغاء اشتراك واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_res_partner__ps_wa_opt_out_date
+msgid "WhatsApp Opt-out Date"
+msgstr "تاريخ إلغاء اشتراك واتساب"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/models/ps_wa_template.py:0
+#, python-format
+msgid "WhatsApp sent to +%(number)s (%(template)s)"
+msgstr "تم إرسال واتساب إلى +%(number)s (%(template)s)"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_template
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ir_actions_server__ps_wa_template_id
+#: model:ir.model.fields,field_description:prosys_whatsapp_connector.field_ir_cron__ps_wa_template_id
+msgid "WhatsApp Template"
+msgstr "قالب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_template_button
+msgid "WhatsApp Template Button"
+msgstr "زر قالب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_template_variable
+msgid "WhatsApp Template Variable"
+msgstr "متغير قالب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.act_window,name:prosys_whatsapp_connector.action_ps_wa_templates
+msgid "WhatsApp Templates"
+msgstr "قوالب واتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.model,name:prosys_whatsapp_connector.model_ps_wa_webhook_event
+msgid "WhatsApp Webhook Event"
+msgstr "حدث Webhook لواتساب"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.server,name:prosys_whatsapp_connector.ir_cron_ps_wa_queue_ir_actions_server
+#: model:ir.cron,cron_name:prosys_whatsapp_connector.ir_cron_ps_wa_queue
+msgid "WhatsApp: process queue"
+msgstr "واتساب: معالجة قائمة الانتظار"
+
+#. module: prosys_whatsapp_connector
+#: model:ir.actions.server,name:prosys_whatsapp_connector.ir_cron_ps_wa_sync_templates_ir_actions_server
+#: model:ir.cron,cron_name:prosys_whatsapp_connector.ir_cron_ps_wa_sync_templates
+msgid "WhatsApp: synchronise templates"
+msgstr "واتساب: مزامنة القوالب"
+
+#. module: prosys_whatsapp_connector
+#: code:addons/prosys_whatsapp_connector/wizard/ps_wa_composer.py:0
+msgid "You are not allowed to send this template."
+msgstr "غير مسموح لك بإرسال هذا القالب."
+

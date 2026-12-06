@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_ps_wa_root" name="WhatsApp" sequence="45"
+              web_icon="prosys_whatsapp_connector,static/description/icon.png"
+              groups="group_ps_wa_user"/>
+
+    <menuitem id="menu_ps_wa_channels" name="Conversations" parent="menu_ps_wa_root"
+              action="action_ps_wa_channels" sequence="10"/>
+    <menuitem id="menu_ps_wa_messages" name="Messages" parent="menu_ps_wa_root"
+              action="action_ps_wa_messages" sequence="20"/>
+
+    <menuitem id="menu_ps_wa_templates" name="Templates" parent="menu_ps_wa_root"
+              action="action_ps_wa_templates" sequence="30"
+              groups="group_ps_wa_manager"/>
+
+    <menuitem id="menu_ps_wa_config" name="Configuration" parent="menu_ps_wa_root"
+              sequence="90" groups="group_ps_wa_manager"/>
+    <menuitem id="menu_ps_wa_accounts" name="WhatsApp Accounts" parent="menu_ps_wa_config"
+              action="action_ps_wa_accounts" sequence="10"/>
+    <menuitem id="menu_ps_wa_webhook_events" name="Webhook Events" parent="menu_ps_wa_config"
+              action="action_ps_wa_webhook_events" sequence="20"/>
+</odoo>

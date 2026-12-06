@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ps_wa_message_tree" model="ir.ui.view">
+        <field name="name">ps.wa.message.tree</field>
+        <field name="model">ps.wa.message</field>
+        <field name="arch" type="xml">
+            <tree create="false" decoration-danger="state == 'failed'" decoration-muted="state == 'cancel'">
+                <field name="create_date" string="Date"/>
+                <field name="direction"/>
+                <field name="account_id"/>
+                <field name="partner_id"/>
+                <field name="phone"/>
+                <field name="body"/>
+                <field name="template_id" optional="hide"/>
+                <field name="state" widget="badge"
+                       decoration-success="state in ('delivered', 'read', 'received')"
+                       decoration-info="state in ('outgoing', 'accepted', 'sent')"
+                       decoration-danger="state == 'failed'"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_message_form" model="ir.ui.view">
+        <field name="name">ps.wa.message.form</field>
+        <field name="model">ps.wa.message</field>
+        <field name="arch" type="xml">
+            <form create="false" edit="false">
+                <header>
+                    <button name="action_retry" type="object" string="Retry" class="btn-primary"
+                            invisible="direction != 'out' or state not in ('failed', 'cancel')"
+                            groups="prosys_whatsapp_connector.group_ps_wa_manager"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state != 'outgoing'"
+                            groups="prosys_whatsapp_connector.group_ps_wa_manager"/>
+                    <button name="action_open_channel" type="object" string="Open Conversation"
+                            invisible="not channel_id"/>
+                    <button name="action_open_document" type="object" string="Open Document"
+                            invisible="not res_id"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="direction"/>
+                            <field name="account_id"/>
+                            <field name="partner_id"/>
+                            <field name="phone"/>
+                            <field name="channel_id"/>
+                        </group>
+                        <group>
+                            <field name="create_date" string="Date"/>
+                            <field name="message_type"/>
+                            <field name="template_id" invisible="not template_id"/>
+                            <field name="attachment_id" invisible="not attachment_id"/>
+                            <field name="res_model" invisible="1"/>
+                            <field name="res_id" invisible="1"/>
+                            <field name="provider_message_id"/>
+                            <field name="provider_state"/>
+                            <field name="retry_count" invisible="direction != 'out'"/>
+                        </group>
+                    </group>
+                    <field name="body"/>
+                    <group invisible="not failure_reason">
+                        <field name="failure_reason" class="text-danger"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_message_search" model="ir.ui.view">
+        <field name="name">ps.wa.message.search</field>
+        <field name="model">ps.wa.message</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="phone"/>
+                <field name="partner_id"/>
+                <field name="body"/>
+                <field name="account_id"/>
+                <filter name="incoming" string="Incoming" domain="[('direction', '=', 'in')]"/>
+                <filter name="outgoing" string="Outgoing" domain="[('direction', '=', 'out')]"/>
+                <separator/>
+                <filter name="queued" string="In Queue" domain="[('state', '=', 'outgoing')]"/>
+                <filter name="failed" string="Failed" domain="[('state', '=', 'failed')]"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_account" string="Account" context="{'group_by': 'account_id'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_partner" string="Contact" context="{'group_by': 'partner_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_ps_wa_messages" model="ir.actions.act_window">
+        <field name="name">WhatsApp Messages</field>
+        <field name="res_model">ps.wa.message</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_ps_wa_message_search"/>
+    </record>
+</odoo>

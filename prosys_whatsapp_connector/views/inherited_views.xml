@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_server_action_form_ps_wa" model="ir.ui.view">
+        <field name="name">ir.actions.server.form.ps_wa</field>
+        <field name="model">ir.actions.server</field>
+        <field name="inherit_id" ref="base.view_server_action_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='state']" position="after">
+                <div class="mt-3" invisible="state != 'ps_whatsapp'">
+                    <label for="ps_wa_template_id" class="fw-bold me-3"/>
+                    <field name="ps_wa_template_id" options="{'no_create': True}" class="w-50"
+                           required="state == 'ps_whatsapp'" placeholder="Choose an approved template..."/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_form_ps_wa" model="ir.ui.view">
+        <field name="name">res.partner.form.ps_wa</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='mobile']" position="after">
+                <field name="ps_wa_opt_out" groups="prosys_whatsapp_connector.group_ps_wa_user"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

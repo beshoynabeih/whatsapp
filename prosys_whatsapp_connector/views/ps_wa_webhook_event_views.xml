@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ps_wa_webhook_event_tree" model="ir.ui.view">
+        <field name="name">ps.wa.webhook.event.tree</field>
+        <field name="model">ps.wa.webhook.event</field>
+        <field name="arch" type="xml">
+            <tree create="false" decoration-danger="state == 'error'">
+                <field name="create_date" string="Received"/>
+                <field name="account_id"/>
+                <field name="provider"/>
+                <field name="state" widget="badge"/>
+                <field name="error"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_webhook_event_form" model="ir.ui.view">
+        <field name="name">ps.wa.webhook.event.form</field>
+        <field name="model">ps.wa.webhook.event</field>
+        <field name="arch" type="xml">
+            <form create="false" edit="false">
+                <header>
+                    <button name="action_reprocess" type="object" string="Process Again"
+                            invisible="state == 'done'" class="btn-primary"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="account_id"/>
+                        <field name="provider"/>
+                        <field name="create_date" string="Received"/>
+                        <field name="processed_date"/>
+                        <field name="error" invisible="not error" class="text-danger"/>
+                    </group>
+                    <field name="payload" widget="ace" options="{'mode': 'javascript'}"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_webhook_event_search" model="ir.ui.view">
+        <field name="name">ps.wa.webhook.event.search</field>
+        <field name="model">ps.wa.webhook.event</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="account_id"/>
+                <field name="payload"/>
+                <filter name="errors" string="Errors" domain="[('state', '=', 'error')]"/>
+                <filter name="pending" string="Pending" domain="[('state', '=', 'new')]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_ps_wa_webhook_events" model="ir.actions.act_window">
+        <field name="name">Webhook Events</field>
+        <field name="res_model">ps.wa.webhook.event</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

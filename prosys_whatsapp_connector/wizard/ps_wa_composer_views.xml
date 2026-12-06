@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ps_wa_composer_form" model="ir.ui.view">
+        <field name="name">ps.wa.composer.form</field>
+        <field name="model">ps.wa.composer</field>
+        <field name="arch" type="xml">
+            <form string="Send WhatsApp">
+                <field name="res_model" invisible="1" force_save="1"/>
+                <field name="res_ids" invisible="1" force_save="1"/>
+                <field name="allowed_template_ids" invisible="1"/>
+                <div class="alert alert-warning" role="alert" invisible="not warning">
+                    <field name="warning"/>
+                </div>
+                <div class="alert alert-info" role="alert" invisible="allowed_template_ids">
+                    No approved WhatsApp template applies to this document type yet.
+                </div>
+                <group>
+                    <field name="template_id" options="{'no_create': True, 'no_open': True}"/>
+                    <field name="account_id" readonly="1" invisible="not template_id"/>
+                    <field name="phone" invisible="record_count != 1"/>
+                    <field name="record_count" string="Recipients" invisible="record_count &lt; 2"/>
+                </group>
+                <field name="preview" invisible="not template_id"/>
+                <footer>
+                    <button name="action_send" type="object" string="Send" class="btn-primary"
+                            invisible="not template_id"/>
+                    <button string="Cancel" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

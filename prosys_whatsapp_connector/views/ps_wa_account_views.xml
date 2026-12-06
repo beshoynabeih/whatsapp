@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ps_wa_account_tree" model="ir.ui.view">
+        <field name="name">ps.wa.account.tree</field>
+        <field name="model">ps.wa.account</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="provider"/>
+                <field name="display_phone_number"/>
+                <field name="connection_state" widget="badge"
+                       decoration-success="connection_state == 'ok'"
+                       decoration-danger="connection_state == 'error'"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_ps_wa_account_form" model="ir.ui.view">
+        <field name="name">ps.wa.account.form</field>
+        <field name="model">ps.wa.account</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_test_connection" type="object" string="Test Connection"
+                            class="btn-primary"/>
+                    <button name="action_sync_templates" type="object" string="Sync Templates"
+                            invisible="connection_state != 'ok'"/>
+                    <field name="connection_state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_templates" type="object" class="oe_stat_button" icon="fa-file-text-o">
+                            <field name="template_count" widget="statinfo" string="Templates"/>
+                        </button>
+                        <button name="action_open_channels" type="object" class="oe_stat_button" icon="fa-comments">
+                            <field name="channel_count" widget="statinfo" string="Conversations"/>
+                        </button>
+                        <button name="action_open_messages" type="object" class="oe_stat_button" icon="fa-list">
+                            <field name="message_count" widget="statinfo" string="Messages"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Sales WhatsApp"/></h1>
+                    </div>
+                    <div class="alert alert-danger" role="alert" invisible="connection_state != 'error'">
+                        <field name="connection_message" readonly="1"/>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="provider" widget="radio"/>
+                            <field name="display_phone_number"/>
+                            <field name="default_country_id"/>
+                        </group>
+                        <group>
+                            <field name="notify_user_ids" widget="many2many_tags"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Credentials" name="credentials">
+                            <group invisible="provider != 'taqnyat'">
+                                <div class="text-muted" colspan="2">
+                                    In your Taqnyat account open Developer &gt; Application, create an
+                                    application with only the WhatsApp service enabled and copy its Bearer token.
+                                </div>
+                                <field name="taqnyat_token" password="True" required="provider == 'taqnyat'"/>
+                                <field name="taqnyat_base_url"/>
+                            </group>
+                            <group invisible="provider != 'meta'">
+                                <div class="text-muted" colspan="2">
+                                    Values from your Meta developer app (WhatsApp &gt; API Setup).
+                                    Use a permanent System User token.
+                                </div>
+                                <field name="meta_app_id"/>
+                                <field name="meta_app_secret" password="True"/>
+                                <field name="meta_waba_id"/>
+                                <field name="meta_phone_number_id" required="provider == 'meta'"/>
+                                <field name="meta_access_token" password="True" required="provider == 'meta'"/>
+                                <field name="meta_api_version"/>
+                            </group>
+                        </page>
+                        <page string="Opt-out" name="opt_out">
+                            <group>
+                                <field name="opt_out_keywords"/>
+                                <field name="opt_in_keywords"/>
+                            </group>
+                            <div class="text-muted">
+                                Contacts who opt out no longer receive Marketing templates;
+                                Utility and Authentication templates are still sent.
+                            </div>
+                        </page>
+                        <page string="Webhook" name="webhook">
+                            <group>
+                                <field name="callback_url" widget="CopyClipboardChar"/>
+                                <field name="webhook_verify_token" widget="CopyClipboardChar"
+                                       invisible="provider != 'meta'"/>
+                            </group>
+                            <div class="text-muted" invisible="provider != 'meta'">
+                                In Meta: WhatsApp &gt; Configuration &gt; Webhook, paste the Callback URL and the
+                                Verify Token, then subscribe to the <b>messages</b> field.
+                            </div>
+                            <div class="text-muted" invisible="provider != 'taqnyat'">
+                                Send this Callback URL to Taqnyat (or set it in your Taqnyat account) so customer
+                                messages and delivery reports reach Odoo. It contains a secret: do not share it.
+                            </div>
+                            <button name="action_regenerate_secrets" type="object" string="Regenerate Secrets"
+                                    class="btn-secondary mt-3"
+                                    confirm="The current callback URL / verify token will stop working. Continue?"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_ps_wa_accounts" model="ir.actions.act_window">
+        <field name="name">WhatsApp Accounts</field>
+        <field name="res_model">ps.wa.account</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{'active_test': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Connect your first WhatsApp Business number</p>
+            <p>Choose Taqnyat or the Meta WhatsApp Cloud API, enter the credentials and test the connection.</p>
+        </field>
+    </record>
+</odoo>

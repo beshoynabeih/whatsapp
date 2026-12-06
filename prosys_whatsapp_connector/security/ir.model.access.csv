@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ps_wa_account_user,ps.wa.account user,model_ps_wa_account,group_ps_wa_user,1,0,0,0
+access_ps_wa_account_manager,ps.wa.account manager,model_ps_wa_account,group_ps_wa_manager,1,1,1,1
+access_ps_wa_message_user,ps.wa.message user,model_ps_wa_message,group_ps_wa_user,1,0,0,0
+access_ps_wa_message_manager,ps.wa.message manager,model_ps_wa_message,group_ps_wa_manager,1,1,1,1
+access_ps_wa_webhook_event_manager,ps.wa.webhook.event manager,model_ps_wa_webhook_event,group_ps_wa_manager,1,1,0,1
+access_ps_wa_template_user,ps.wa.template user,model_ps_wa_template,group_ps_wa_user,1,0,0,0
+access_ps_wa_template_manager,ps.wa.template manager,model_ps_wa_template,group_ps_wa_manager,1,1,1,1
+access_ps_wa_template_variable_user,ps.wa.template.variable user,model_ps_wa_template_variable,group_ps_wa_user,1,0,0,0
+access_ps_wa_template_variable_manager,ps.wa.template.variable manager,model_ps_wa_template_variable,group_ps_wa_manager,1,1,1,1
+access_ps_wa_template_button_user,ps.wa.template.button user,model_ps_wa_template_button,group_ps_wa_user,1,0,0,0
+access_ps_wa_template_button_manager,ps.wa.template.button manager,model_ps_wa_template_button,group_ps_wa_manager,1,1,1,1
+access_ps_wa_composer_user,ps.wa.composer user,model_ps_wa_composer,group_ps_wa_user,1,1,1,1
